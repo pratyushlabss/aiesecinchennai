@@ -24,7 +24,12 @@ Who can change the sheet, backend and live site, and how updates are published: 
 
 ## Deploy
 Live at https://aiesec-chennai-recruitments.pages.dev (Cloudflare Pages).
-Run `npm run deploy`: it builds and uploads `dist/`. It reads `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`
+
+**Every push to `main` publishes the site automatically** ([.github/workflows/deploy.yml](.github/workflows/deploy.yml)), using the
+repository secrets `VITE_API_URL`, `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`. Watch it under the repo's Actions tab.
+It does not publish the backend; that is still `npm run backend:deploy`.
+
+To publish from your own computer instead, run `npm run deploy`: it builds and uploads `dist/`. It reads `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID`
 from `.env` (never commit it; never prefix those with `VITE_`).
 
 ## Backend
