@@ -1,0 +1,7 @@
+{
+  // Cloudflare Pages. Deploy: npm run build && npx wrangler pages deploy
+  // With no 404.html, Pages serves index.html for /register, /pay and /status.
+  "name": "aiesec-chennai-recruitments",
+  "pages_build_output_dir": "./dist",
+  "compatibility_date": "2026-12-01"
+}

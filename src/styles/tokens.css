@@ -1,0 +1,51 @@
+/* Foundations from Figma ("Foundations" page). Six colours only, and no second blue. */
+:root {
+  --blue: #037ef3; /* buttons, links, blue sections */
+  --white: #ffffff; /* main background */
+  --light-grey: #f3f4f7; /* alternate sections and panels */
+  --mid-grey: #caccd1; /* card borders and dividers */
+  --dark-grey: #52565e; /* all text, and input borders */
+  --orange-red: #f85a40; /* error borders and icons only */
+
+  /* 8px spacing scale */
+  --space-8: 8px;
+  --space-16: 16px;
+  --margin-phone: 20px;
+  --space-24: 24px;
+  --space-32: 32px;
+  --space-48: 48px;
+  --space-64: 64px;
+  --space-96: 96px;
+
+  --radius-card: 12px; /* cards and photos */
+  --radius-control: 8px; /* buttons and inputs */
+
+  --font: 'Lato', system-ui, -apple-system, 'Segoe UI', sans-serif;
+
+  /* Phone text styles are the default; laptop styles switch on at 900px. */
+  --h1-size: 38px;
+  --h1-line: 44px;
+  --h2-size: 30px;
+  --h2-line: 36px;
+  --h3-size: 22px;
+  --h3-line: 28px;
+  --body-size: 17px;
+  --body-line: 26px;
+  --section-y: var(--space-64);
+  --section-gap: var(--space-32);
+}
+
+@media (min-width: 900px) {
+  :root {
+    --h1-size: 64px;
+    --h1-line: 72px;
+    --h2-size: 44px;
+    --h2-line: 52px;
+    --h3-size: 26px;
+    --h3-line: 32px;
+    --body-size: 18px;
+    --body-line: 28px;
+    --section-y: var(--space-96);
+    --section-gap: var(--space-48);
+  }
+}
