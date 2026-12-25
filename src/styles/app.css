@@ -734,7 +734,8 @@ fieldset {
 .hero__photo {
   position: relative;
   width: calc(100% - 24px);
-  height: 276px;
+  /* 276px on phones (Figma), taller on tablets so the card never hides the front row */
+  height: clamp(276px, 62vw, 520px);
   margin-bottom: -56px;
   border-radius: 12px;
 }
@@ -819,7 +820,8 @@ fieldset {
   gap: var(--space-32);
 }
 .split__photo {
-  height: 260px;
+  /* 260px on phones (Figma), taller on tablets so heads are not cut */
+  height: clamp(260px, 55vw, 440px);
 }
 @media (min-width: 900px) {
   .split {
@@ -1085,7 +1087,8 @@ fieldset {
 
 /* ---------- Register ---------- */
 .banner {
-  height: 200px;
+  /* Scales with width so every face in the group photo stays in frame */
+  height: clamp(200px, 32vw, 600px);
 }
 .event-details {
   display: flex;
@@ -1183,9 +1186,6 @@ fieldset {
   color: var(--dark-grey);
 }
 @media (min-width: 900px) {
-  .banner {
-    height: 320px;
-  }
   .event-details {
     padding-block: var(--space-64) var(--space-48);
   }

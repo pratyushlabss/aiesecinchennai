@@ -52,7 +52,7 @@ export default function Home() {
             brief="Team photo"
             src={teamWide}
             alt="The AIESEC in Chennai team together"
-            focus="50% 70%"
+            focus="50% 80%"
             width={1186}
             height={886}
             eager
@@ -96,7 +96,7 @@ export default function Home() {
               brief="The team at work"
               src={teamAtWork}
               alt="AIESEC in Chennai members at work"
-              focus="50% 78%"
+              focus="50% 62%"
               width={751}
               height={1000}
             />

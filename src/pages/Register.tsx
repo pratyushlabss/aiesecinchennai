@@ -79,7 +79,7 @@ export default function Register() {
           brief="Team photo"
           src={teamWide}
           alt="The AIESEC in Chennai team together"
-          focus="50% 58%"
+          focus="50% 68%"
           width={1186}
           height={886}
           eager
